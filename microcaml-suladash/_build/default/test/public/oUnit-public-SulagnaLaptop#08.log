@@ -1,0 +1,21 @@
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Start test public:7:public_parser_expr_nested_let.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Test public:7:public_parser_expr_nested_let is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: End test public:7:public_parser_expr_nested_let.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Start test public:32:public_parser_mutop_simple_def_and_let.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Test public:32:public_parser_mutop_simple_def_and_let is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: End test public:32:public_parser_mutop_simple_def_and_let.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Start test public:39:public_eval_expr_let_fun.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Test public:39:public_eval_expr_let_fun is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: End test public:39:public_eval_expr_let_fun.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Start test public:46:public_eval_expr_simple_sub.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Test public:46:public_eval_expr_simple_sub is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: End test public:46:public_eval_expr_simple_sub.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Start test public:52:public_eval_expr_single_let.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Test public:52:public_eval_expr_single_let is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: End test public:52:public_eval_expr_single_let.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Start test public:60:public_eval_expr_record1.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Test public:60:public_eval_expr_record1 is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: End test public:60:public_eval_expr_record1.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Start test public:67:public_eval_mutop_factorial.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: Test public:67:public_eval_mutop_factorial is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#08 I: End test public:67:public_eval_mutop_factorial.

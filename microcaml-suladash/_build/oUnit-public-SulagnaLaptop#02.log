@@ -1,0 +1,48 @@
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: Start test public:1:public_parser_expr_add1.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 W: Skip test public:1:public_parser_expr_add1: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: End test public:1:public_parser_expr_add1.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: Start test public:12:public_parser_expr_simple_sub.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 W: Skip test public:12:public_parser_expr_simple_sub: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: End test public:12:public_parser_expr_simple_sub.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: Start test public:15:public_parser_expr_single_bool.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 W: Skip test public:15:public_parser_expr_single_bool: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: End test public:15:public_parser_expr_single_bool.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: Start test public:25:public_parser_expr_record_empty.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Test public:25:public_parser_expr_record_empty exited with an error.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: File "src/parser.ml", line 512, characters 4-9: Pattern matching failed in test public:25:public_parser_expr_record_empty.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Raised at P4__Parser.parse_record_body.parse_fields in file "src/parser.ml", lines 512-522, characters 4-36
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Called from P4__Parser.parse_primary in file "src/parser.ml", line 504, characters 25-47
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Called from P4__Parser.parse_select in file "src/parser.ml", line 468, characters 19-37
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Called from P4__Parser.parse_app in file "src/parser.ml", line 457, characters 19-36
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Called from P4__Parser.parse_concat in file "src/parser.ml", line 438, characters 19-35
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Called from P4__Parser.parse_multiplicative in file "src/parser.ml", line 424, characters 19-36
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Called from P4__Parser.parse_additive in file "src/parser.ml", line 410, characters 19-44
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Called from P4__Parser.parse_relational in file "src/parser.ml", line 388, characters 19-38
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Called from P4__Parser.parse_equality in file "src/parser.ml", line 374, characters 19-40
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Called from P4__Parser.parse_and in file "src/parser.ml", line 364, characters 19-38
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Called from P4__Parser.parse_or in file "src/parser.ml", line 354, characters 19-33
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Called from TestUtils.run_test_expr in file "test/testUtils.ml", line 95, characters 20-51
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 E: 
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: End test public:25:public_parser_expr_record_empty.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: Start test public:35:public_eval_expr_add1.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 W: Skip test public:35:public_eval_expr_add1: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: End test public:35:public_eval_expr_add1.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: Start test public:37:public_eval_expr_double_fun.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 W: Skip test public:37:public_eval_expr_double_fun: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: End test public:37:public_eval_expr_double_fun.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: Start test public:45:public_eval_expr_simple_mult.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 W: Skip test public:45:public_eval_expr_simple_mult: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: End test public:45:public_eval_expr_simple_mult.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: Start test public:50:public_eval_expr_single_fun.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 W: Skip test public:50:public_eval_expr_single_fun: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: End test public:50:public_eval_expr_single_fun.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: Start test public:60:public_eval_expr_record1.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 W: Skip test public:60:public_eval_expr_record1: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: End test public:60:public_eval_expr_record1.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: Start test public:64:public_eval_expr_record_select_let.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 W: Skip test public:64:public_eval_expr_record_select_let: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: End test public:64:public_eval_expr_record_select_let.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: Start test public:69:public_mutop_nonempty_env.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 W: Skip test public:69:public_mutop_nonempty_env: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#02 I: End test public:69:public_mutop_nonempty_env.

@@ -1,0 +1,21 @@
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Start test public:4:public_parser_expr_let_if.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Test public:4:public_parser_expr_let_if is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: End test public:4:public_parser_expr_let_if.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Start test public:10:public_parser_expr_simple_div.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Test public:10:public_parser_expr_simple_div is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: End test public:10:public_parser_expr_simple_div.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Start test public:29:public_parser_expr_record_select.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Test public:29:public_parser_expr_record_select is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: End test public:29:public_parser_expr_record_select.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Start test public:40:public_eval_expr_minus_one.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Test public:40:public_eval_expr_minus_one is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: End test public:40:public_eval_expr_minus_one.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Start test public:47:public_eval_expr_simple_sum.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Test public:47:public_eval_expr_simple_sum is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: End test public:47:public_eval_expr_simple_sum.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Start test public:56:public_eval_expr_single_or.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Test public:56:public_eval_expr_single_or is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: End test public:56:public_eval_expr_single_or.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Start test public:64:public_eval_expr_record_select_let.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: Test public:64:public_eval_expr_record_select_let is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#05 I: End test public:64:public_eval_expr_record_select_let.

@@ -1,0 +1,18 @@
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 I: Start test public:5:public_parser_expr_let_fun.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 W: Skip test public:5:public_parser_expr_let_fun: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 I: End test public:5:public_parser_expr_let_fun.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 I: Start test public:8:public_parser_expr_simple_equal.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 W: Skip test public:8:public_parser_expr_simple_equal: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 I: End test public:8:public_parser_expr_simple_equal.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 I: Start test public:19:public_parser_expr_single_notequal.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 W: Skip test public:19:public_parser_expr_single_notequal: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 I: End test public:19:public_parser_expr_single_notequal.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 I: Start test public:27:public_parser_expr_record2.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 W: Skip test public:27:public_parser_expr_record2: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 I: End test public:27:public_parser_expr_record2.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 I: Start test public:46:public_eval_expr_simple_sub.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 W: Skip test public:46:public_eval_expr_simple_sub: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 I: End test public:46:public_eval_expr_simple_sub.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 I: Start test public:55:public_eval_expr_single_number.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 W: Skip test public:55:public_eval_expr_single_number: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#06 I: End test public:55:public_eval_expr_single_number.

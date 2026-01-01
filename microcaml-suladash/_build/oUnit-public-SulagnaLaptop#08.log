@@ -1,0 +1,27 @@
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: Start test public:7:public_parser_expr_nested_let.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 W: Skip test public:7:public_parser_expr_nested_let: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: End test public:7:public_parser_expr_nested_let.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: Start test public:14:public_parser_expr_single_and.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 W: Skip test public:14:public_parser_expr_single_and: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: End test public:14:public_parser_expr_single_and.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: Start test public:20:public_parser_expr_single_not.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 W: Skip test public:20:public_parser_expr_single_not: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: End test public:20:public_parser_expr_single_not.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: Start test public:26:public_parser_expr_record1.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 W: Skip test public:26:public_parser_expr_record1: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: End test public:26:public_parser_expr_record1.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: Start test public:31:public_parser_mutop_pi_def.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 W: Skip test public:31:public_parser_mutop_pi_def: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: End test public:31:public_parser_mutop_pi_def.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: Start test public:41:public_eval_expr_nested_let.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 W: Skip test public:41:public_eval_expr_nested_let: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: End test public:41:public_eval_expr_nested_let.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: Start test public:53:public_eval_expr_single_notequal.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 W: Skip test public:53:public_eval_expr_single_notequal: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: End test public:53:public_eval_expr_single_notequal.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: Start test public:58:public_eval_expr_shadow.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 W: Skip test public:58:public_eval_expr_shadow: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: End test public:58:public_eval_expr_shadow.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: Start test public:66:public_eval_mutop_simple_def_and_let.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 W: Skip test public:66:public_eval_mutop_simple_def_and_let: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#08 I: End test public:66:public_eval_mutop_simple_def_and_let.

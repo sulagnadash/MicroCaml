@@ -1,0 +1,15 @@
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 I: Start test public:0:public_parser_nothing.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 W: Skip test public:0:public_parser_nothing: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 I: End test public:0:public_parser_nothing.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 I: Start test public:13:public_parser_expr_simple_sum.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 W: Skip test public:13:public_parser_expr_simple_sum: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 I: End test public:13:public_parser_expr_simple_sum.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 I: Start test public:21:public_parser_expr_single_number.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 W: Skip test public:21:public_parser_expr_single_number: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 I: End test public:21:public_parser_expr_single_number.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 I: Start test public:47:public_eval_expr_simple_sum.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 W: Skip test public:47:public_eval_expr_simple_sum: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 I: End test public:47:public_eval_expr_simple_sum.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 I: Start test public:54:public_eval_expr_single_not.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 W: Skip test public:54:public_eval_expr_single_not: Test disabled.
+2025-07-16T21:15:45+00:00 SulagnaLaptop#01 I: End test public:54:public_eval_expr_single_not.

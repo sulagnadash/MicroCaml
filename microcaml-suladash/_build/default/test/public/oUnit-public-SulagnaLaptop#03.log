@@ -1,0 +1,30 @@
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Start test public:2:public_parser_expr_apply.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Test public:2:public_parser_expr_apply is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: End test public:2:public_parser_expr_apply.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Start test public:12:public_parser_expr_simple_sub.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Test public:12:public_parser_expr_simple_sub is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: End test public:12:public_parser_expr_simple_sub.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Start test public:17:public_parser_expr_single_if.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Test public:17:public_parser_expr_single_if is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: End test public:17:public_parser_expr_single_if.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Start test public:22:public_parser_expr_single_or.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Test public:22:public_parser_expr_single_or is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: End test public:22:public_parser_expr_single_or.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Start test public:27:public_parser_expr_record2.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Test public:27:public_parser_expr_record2 is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: End test public:27:public_parser_expr_record2.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Start test public:36:public_eval_expr_apply.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Test public:36:public_eval_expr_apply is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: End test public:36:public_eval_expr_apply.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Start test public:45:public_eval_expr_simple_mult.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Test public:45:public_eval_expr_simple_mult is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: End test public:45:public_eval_expr_simple_mult.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Start test public:53:public_eval_expr_single_notequal.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Test public:53:public_eval_expr_single_notequal is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: End test public:53:public_eval_expr_single_notequal.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Start test public:61:public_eval_expr_record2.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Test public:61:public_eval_expr_record2 is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: End test public:61:public_eval_expr_record2.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Start test public:70:public_err_div_by_zero.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: Test public:70:public_err_div_by_zero is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#03 I: End test public:70:public_err_div_by_zero.

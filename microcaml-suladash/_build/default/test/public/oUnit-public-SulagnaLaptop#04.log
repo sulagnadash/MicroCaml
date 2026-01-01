@@ -1,0 +1,24 @@
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Start test public:3:public_parser_expr_double_fun.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Test public:3:public_parser_expr_double_fun is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: End test public:3:public_parser_expr_double_fun.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Start test public:11:public_parser_expr_simple_mult.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Test public:11:public_parser_expr_simple_mult is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: End test public:11:public_parser_expr_simple_mult.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Start test public:30:public_parser_expr_record_select_let.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Test public:30:public_parser_expr_record_select_let is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: End test public:30:public_parser_expr_record_select_let.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Start test public:37:public_eval_expr_double_fun.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Test public:37:public_eval_expr_double_fun is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: End test public:37:public_eval_expr_double_fun.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Start test public:44:public_eval_expr_simple_div.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Test public:44:public_eval_expr_simple_div is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: End test public:44:public_eval_expr_simple_div.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Start test public:51:public_eval_expr_single_if.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Test public:51:public_eval_expr_single_if is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: End test public:51:public_eval_expr_single_if.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Start test public:58:public_eval_expr_shadow.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Test public:58:public_eval_expr_shadow is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: End test public:58:public_eval_expr_shadow.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Start test public:66:public_eval_mutop_simple_def_and_let.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: Test public:66:public_eval_mutop_simple_def_and_let is successful.
+2025-07-17T01:07:29+00:00 SulagnaLaptop#04 I: End test public:66:public_eval_mutop_simple_def_and_let.
